@@ -1,0 +1,8 @@
+# Puzzle inputs and examples: Advent of Code asks people not to publish them.
+input*.txt
+# Build output and editor files
+*.class
+out/
+.idea/
+*.iml
+.DS_Store
